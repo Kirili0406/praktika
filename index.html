@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameZone — Главная</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Фоновое изображение и стили для секции hero */
+    .hero {
+      position: relative;
+      height: 100vh;
+      background: url('фон.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.5); /* затемнение фона */
+      z-index: 1;
+    }
+
+    .hero-text {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      padding: 20px;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #ff4500;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #e03e00;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Game<span>Zone</span></div>
+    <nav>
+      <a href="index.html" class="active">Главная</a>
+      <a href="reviews.html">Обзоры</a>
+      <a href="top.html">Рейтинги</a>
+      <a href="contact.html">Контакты</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-text">
+      <h1>Мир игр — без границ</h1>
+      <p>GameZone — всё о лучших играх, рейтингах и новинках индустрии.</p>
+      <a href="top.html" class="btn">Смотреть рейтинг</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 GameZone — создано игроками для игроков</p>
+  </footer>
+</body>
+</html>
